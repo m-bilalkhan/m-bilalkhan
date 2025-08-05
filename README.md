@@ -1,4 +1,4 @@
-##👋 Hi there, I'm Bilal Khan!
+**👋 Hi there, I'm Bilal Khan!**
 
 I’m a Computer Science student, with a strong interest in Cloud Computing, DevOps, and Infrastructure Automation. I enjoy building scalable and automated solutions, and I’m actively sharpening my skills through hands-on projects and continuous self-learning.
 
@@ -6,12 +6,12 @@ I’m a Computer Science student, with a strong interest in Cloud Computing, Dev
 
 🔧 Core Skills & Focus Areas
 
-☁️ Cloud Computing – AWS
-🛠️ Infrastructure As Code – Terraform
-🔄 DevOps & CI/CD – GitHub Actions, Jenkins
-🐳 Containerization – Docker
-💻 Linux System Administration & Shell Scripting
-🔍 Monitoring – Prometheus & Grafana
+☁️ Cloud Computing – AWS</br>
+🛠️ Infrastructure As Code – Terraform</br>
+🔄 DevOps & CI/CD – GitHub Actions, Jenkins</br>
+🐳 Containerization – Docker</br>
+💻 Linux System Administration & Shell Scripting</br>
+🔍 Monitoring – Prometheus & Grafana</br>
 
 ---
 
